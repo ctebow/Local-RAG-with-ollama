@@ -32,3 +32,5 @@ The workflow is designed to be simple and efficient:
 -   **`local_search/`**: Contains the logic for creating, storing, and querying the vector indexes of your code projects.
 -   **`gemini_agent/`**: Contains the logic for formatting the final prompt to be used with the Gemini CLI.
 -   **`index_storage/`**: The default storage directory for the generated vector indexes.
+
+(This README was written with the assistance of GEMINI CLI 2.5)
